@@ -1,0 +1,42 @@
+name: liquid_glass_player
+description: Apple iOS Liquid Glass Media Player
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  liquid_glass_widgets: ^0.1.0
+  just_audio: ^0.9.38
+  audio_session: ^0.1.17
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: SFPro
+      fonts:
+        - asset: assets/fonts/SF-Pro.ttf
+          weight: 400
+        - asset: assets/fonts/SF-Pro-Bold.ttf
+          weight: 700
+    - family: SFArabic
+      fonts:
+        - asset: assets/fonts/SF-Arabic.ttf
+          weight: 400
+        - asset: assets/fonts/SF-Arabic-Bold.ttf
+          weight: 700
+  assets:
+    - assets/images/
+    - assets/icons/
