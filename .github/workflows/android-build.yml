@@ -31,7 +31,7 @@ jobs:
       - name: تثبيت Flutter SDK
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.19.0'
+          flutter-version: '3.22.0'
           channel: 'stable'
 
       - name: جلب التبعيات
